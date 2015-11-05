@@ -6,7 +6,7 @@ What you need is just copy the files into adequate folder.
 ## Folder Setting
 I recommend the following folder hierarchy.
 
-![Folder Hierarchy](./Images/FolderHierarchy.PNG)
+![Folder Hierarchy](../Images/FolderHierarchy.PNG)
 
 - bin\_x64: directory for x64 runtime DLLs
 - bin\_x86: directory for x86 runtime DLLs
@@ -53,10 +53,10 @@ Now what you need is to copy the **libpxc** and **libpxcutils** into dependency 
 Two projects (**IntelCamera_MMF_client** and **HSKL_MMF**) support EXE build for testing.  
 You can set its working directory like this:
 
-In case of Win32(x86),
-![Working Directory x86](./Images/SetWorkingDirectory_x86.PNG)
+In case of Win32(x86),  
+![Working Directory x86](../Images/SetWorkingDirectory_x86.PNG)  
 
-In case of x64,
-![Working Directory x64](./Images/SetWorkingDirectory_x64.PNG)
+In case of x64,  
+![Working Directory x64](../Images/SetWorkingDirectory_x64.PNG)  
 
 Then, you can build & run in EXE application.
